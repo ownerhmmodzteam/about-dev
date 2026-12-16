@@ -38,19 +38,15 @@ const portfolio = {
       description: 'Eksperimen aplikasi video Android dengan fokus pada tampilan dan kontrol pemutaran yang nyaman di perangkat mobile.',
       category: 'Android / Video',
       links: { download: 'https://www.mediafire.com/file/88xxt1p5uxm57iz/HM+TUBE_1.5.apk/file', community: 'https://whatsapp.com/channel/0029VbDQhK9GufIwKphQYn1v' }
-    }
+    },
     { id: 'manyaw', name: 'ManYaw', status: 'in-development', description: 'Platform membaca dan menjelajahi manga, manhwa, serta komik dengan pengalaman yang rapi, nyaman, dan responsif.', category: 'Web / Reader', links: { community: 'https://whatsapp.com/channel/0029VbEHj7p4tRrppsYyxy3K' } }
   ],
-  technologies: [
-    { name: 'PHP', category: 'Backend / Web' },
-    { name: 'C++', category: 'Native / System' },
-    { name: 'Java', category: 'App / System' },
-    { name: 'Kotlin', category: 'Android Development' },
-    { name: 'Jet Compose', category: 'Modern UI' },
-    { name: 'Database', category: 'Data Storage' },
-    { name: 'Homelab Server', category: 'Infrastructure' },
-    { name: 'Reverse Engineer', category: 'Software Analysis' },
-    { name: 'Cyber Security', category: 'Security Research' }
+  skills: [
+    { name: 'Software Engineer', description: 'Merancang dan membangun perangkat lunak.' },
+    { name: 'Reverse Engineer', description: 'Menganalisis struktur dan perilaku aplikasi maupun sistem.' },
+    { name: 'Cyber Security', description: 'Eksplorasi keamanan aplikasi dan pengujian keamanan.' },
+    { name: 'Web Development', description: 'Membangun website dan layanan web responsif.' },
+    { name: 'Solo Traveling', description: 'Menjelajahi tempat baru secara mandiri.' }
   ]
 };
 
