@@ -1,9 +1,12 @@
 const portfolio = {
   profile: {
-    name: 'NEST TEAM PROJECT',
+    name: 'Muhammad Raihan Musalah, S.S,',
+    birthDate: '21 September 1998',
     role: 'Independent Developer',
     description: 'Membangun aplikasi, eksperimen digital, dan pengalaman pengguna yang modern.',
-    locale: 'id-ID'
+    locale: 'id-ID',
+    whatsappChannel: 'https://whatsapp.com/channel/0029VbEHj7p4tRrppsYyxy3K',
+    whatsappGroup: 'https://chat.whatsapp.com/EcTT9kqI6p77PGvWSmuA4J?s=cl&p=a&iam=2'
   },
   projects: [
     {
@@ -36,6 +39,7 @@ const portfolio = {
       category: 'Android / Video',
       links: { download: 'https://www.mediafire.com/file/88xxt1p5uxm57iz/HM+TUBE_1.5.apk/file', community: 'https://whatsapp.com/channel/0029VbDQhK9GufIwKphQYn1v' }
     }
+    { id: 'manyaw', name: 'ManYaw', status: 'in-development', description: 'Platform membaca dan menjelajahi manga, manhwa, serta komik dengan pengalaman yang rapi, nyaman, dan responsif.', category: 'Web / Reader', links: { community: 'https://whatsapp.com/channel/0029VbEHj7p4tRrppsYyxy3K' } }
   ],
   technologies: [
     { name: 'PHP', category: 'Backend / Web' },
