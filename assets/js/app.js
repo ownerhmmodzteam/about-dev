@@ -1,11 +1,5 @@
 document.addEventListener("DOMContentLoaded",()=>{const splash=document.getElementById("splash-screen");const hide=()=>{if(splash)splash.classList.add("is-hidden");document.body.classList.remove("loading")};window.setTimeout(hide,650);setupInteractions();document.body.classList.add("page-ready");const items=document.querySelectorAll(".tab-content,.project-card,.tech-card");if("IntersectionObserver"in window&&!window.matchMedia("(prefers-reduced-motion: reduce)").matches){const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("in-view");observer.unobserve(entry.target)}}),{threshold:.08,rootMargin:"0px 0px -28px 0px"});items.forEach(item=>observer.observe(item))}else items.forEach(item=>item.classList.add("in-view"));setupScrollSpy()});
-}, { threshold: 0.08, rootMargin: "0px 0px -28px 0px" });
-                revealItems.forEach(item => observer.observe(item));
-            } else revealItems.forEach(item => item.classList.add("in-view"));
-            setupScrollSpy();
-        });
-
-        function setupScrollSpy() {
+function setupScrollSpy() {
             const sections = ["home", "projects", "tech"].map(id => document.getElementById(id)).filter(Boolean);
             if (!("IntersectionObserver" in window)) return;
             const observer = new IntersectionObserver(entries => {
