@@ -574,8 +574,18 @@
             }
 
             .project-card .project-link.secondary {
-                width: 50px !important;
-                flex: 0 0 50px;
+                width: auto !important;
+                min-width: 0 !important;
+                max-width: 100%;
+                flex: 1 1 100% !important;
+                height: auto;
+                min-height: 50px;
+                padding: 13px 14px !important;
+                white-space: normal !important;
+                overflow-wrap: anywhere;
+                line-height: 1.45;
+                box-sizing: border-box;
+                text-align: center;
             }
 
             .project-icon {
