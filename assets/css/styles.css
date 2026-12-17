@@ -967,3 +967,38 @@
 .project-card{cursor:pointer;outline:none}.project-card:focus-visible{outline:2px solid rgba(255,255,255,.72);outline-offset:4px}.project-modal{position:fixed;inset:0;z-index:9998;display:grid;place-items:center;padding:22px;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .24s ease,visibility .24s ease}.project-modal.is-open{opacity:1;visibility:visible;pointer-events:auto}.project-modal-backdrop{position:absolute;inset:0;background:rgba(0,0,0,.78);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}.project-modal-panel{position:relative;width:min(100%,680px);max-height:min(88dvh,850px);overflow:auto;padding:clamp(22px,4vw,38px);border-radius:28px!important;background:linear-gradient(145deg,rgba(28,28,28,.97),rgba(9,9,9,.97))!important;border-color:rgba(255,255,255,.17)!important;box-shadow:0 35px 100px rgba(0,0,0,.58)!important;transform:translateY(18px) scale(.985);transition:transform .25s ease;overscroll-behavior:contain}.project-modal.is-open .project-modal-panel{transform:translateY(0) scale(1)}.project-modal-close{position:absolute;top:18px;right:18px;width:42px;height:42px;border:1px solid rgba(255,255,255,.14);border-radius:14px;background:rgba(255,255,255,.06);color:#fff;font-size:17px;display:grid;place-items:center;cursor:pointer}.project-modal-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-right:48px}.project-modal-heading .eyebrow{margin:0;font-size:10px}.project-modal-status{padding:7px 11px;border:1px solid rgba(255,255,255,.14);border-radius:999px;background:rgba(255,255,255,.06);font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#e5e5e5}.project-modal-title{margin:26px 0 10px;font-size:clamp(30px,6vw,46px);line-height:1.1;font-weight:850;letter-spacing:-.045em;color:#fff}.project-modal-description{margin:0;color:#aaa;line-height:1.85;font-size:14px}.project-modal-meta{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:25px}.project-modal-meta>div{min-width:0;padding:15px;border:1px solid rgba(255,255,255,.10);border-radius:16px;background:rgba(255,255,255,.035);display:flex;flex-direction:column;gap:8px}.project-modal-meta span{font-size:9px;text-transform:uppercase;letter-spacing:.12em;font-weight:800;color:#858585}.project-modal-meta strong,.project-copy-url{font-size:12px;line-height:1.5;font-weight:750;color:#f3f3f3;overflow-wrap:anywhere}.project-copy-url{width:max-content;max-width:100%;background:none;border:0;padding:0;text-align:left;cursor:pointer}.project-copy-url:hover{color:#fff;text-decoration:underline}.project-modal-features{margin-top:27px}.project-modal-features h3{font-size:15px;font-weight:800;color:#f5f5f5;margin-bottom:14px}.project-modal-features h3 i{margin-right:8px;color:#cfcfcf}.project-modal-features ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 18px;list-style:none;padding:0;margin:0}.project-modal-features li{position:relative;padding-left:20px;color:#b9b9b9;font-size:12px;line-height:1.7}.project-modal-features li::before{content:"";position:absolute;left:0;top:.55em;width:7px;height:7px;border-radius:50%;background:#eee;box-shadow:0 0 10px rgba(255,255,255,.25)}.project-modal-actions{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin-top:30px}.project-modal-actions .project-link{min-height:50px;display:flex;align-items:center;justify-content:center;gap:9px;text-align:center;padding:12px 15px;border-radius:14px;font-size:12px;font-weight:800}.project-modal-actions .is-disabled{opacity:.38;pointer-events:none;filter:grayscale(1)}.project-modal-note{margin:15px 0 0;color:#777;font-size:10px;line-height:1.6;text-align:center}body.modal-open{overflow:hidden}body.modal-open nav{z-index:40}
 @media(max-width:560px){.project-modal{padding:10px;align-items:end}.project-modal-panel{max-height:91dvh;border-radius:24px 24px 16px 16px!important;padding:23px 19px calc(22px + env(safe-area-inset-bottom))}.project-modal-heading{align-items:flex-start;flex-direction:column;padding-right:42px}.project-modal-title{margin-top:20px}.project-modal-meta{grid-template-columns:1fr 1fr}.project-modal-meta>div:last-child{grid-column:1/-1}.project-modal-features ul{grid-template-columns:1fr}.project-modal-actions{grid-template-columns:1fr}.project-modal-close{top:14px;right:14px;width:38px;height:38px}}
 @media(prefers-reduced-motion:reduce){.project-modal,.project-modal-panel{transition:none!important}}
+
+
+/* ManYaw CTA: override the compact icon-only secondary button rule on small screens. */
+.project-card[data-project-id="manyaw"] > div > div:last-child { display:flex; width:100%; min-width:0; }
+.project-card[data-project-id="manyaw"] .project-link.secondary {
+    width:100% !important;
+    min-width:0 !important;
+    max-width:100%;
+    flex:1 1 100% !important;
+    min-height:50px;
+    height:auto;
+    padding:13px 18px !important;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    white-space:normal !important;
+    overflow:visible;
+    line-height:1.45;
+    text-align:center;
+    overflow-wrap:anywhere;
+    box-sizing:border-box;
+}
+.project-card[data-project-id="manyaw"] .project-link.secondary i {
+    flex:0 0 auto;
+    white-space:nowrap;
+}
+@media(max-width:640px) {
+    .project-card[data-project-id="manyaw"] .project-link.secondary {
+        width:100% !important;
+        flex:1 1 100% !important;
+        padding:13px 14px !important;
+        font-size:12px !important;
+    }
+}
