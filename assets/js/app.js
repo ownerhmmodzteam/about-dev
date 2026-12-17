@@ -230,19 +230,49 @@ async function copyProjectUrl() {
     }
 }
 
+async function buildFallbackPortfolio() {
+    return [...document.querySelectorAll(".project-card[data-project-id]")].map(card => {
+        const id = card.dataset.projectId;
+        const title = card.querySelector("h3")?.textContent?.trim() || id;
+        const description = card.querySelector("h3")?.parentElement?.querySelector("p")?.textContent?.trim() || "";
+        const links = [...card.querySelectorAll("a[href]")];
+        return {
+            id, slug: id, name: title, description,
+            version: "Informasi lokal",
+            status: card.querySelector(".project-number")?.parentElement?.querySelector("span")?.textContent?.trim() || "Project",
+            category: "Project",
+            features: [...card.querySelectorAll(".tag")].map(tag => tag.textContent.trim()),
+            links: {
+                download: links.find(link => /download/i.test(link.textContent))?.href || "",
+                review: links.find(link => /tiktok/i.test(link.href))?.href || ""
+            }
+        };
+    });
+}
+
+function normalizeProjectNumbers() {
+    const cards = [...document.querySelectorAll(".project-card[data-project-id]")];
+    cards.forEach((card, index) => {
+        const number = card.querySelector(".project-number");
+        if (number) number.textContent = String(index + 1).padStart(2, "0") + " / " + String(cards.length).padStart(2, "0");
+    });
+}
+
 async function loadPortfolioData() {
     const status = document.getElementById("api-status");
     try {
         const response = await fetch("/api/portfolio", { headers: { Accept: "application/json" }, cache: "no-cache" });
         if (!response.ok) throw new Error("API unavailable");
         const data = await response.json();
-        projectCatalog = data.projects || [];
+        projectCatalog = Array.isArray(data.projects) ? data.projects : [];
+        if (!projectCatalog.length) throw new Error("Portfolio data is empty");
         document.documentElement.dataset.api = "online";
         if (status) {
             status.textContent = "API: online";
             status.classList.add("online");
             status.classList.remove("offline");
         }
+        normalizeProjectNumbers();
         projectCatalog.forEach(project => {
             const card = document.querySelector('[data-project-id="' + project.id + '"]');
             if (!card) return;
@@ -255,6 +285,8 @@ async function loadPortfolioData() {
         });
         syncProjectRoute();
     } catch (_) {
+        projectCatalog = buildFallbackPortfolio();
+        normalizeProjectNumbers();
         document.documentElement.dataset.api = "offline";
         if (status) {
             status.textContent = "API: offline";
@@ -266,8 +298,6 @@ async function loadPortfolioData() {
 
 // Discourage casual copying and long-press image/text actions on the portfolio.
 document.addEventListener("contextmenu", event => event.preventDefault());
-document.addEventListener("copy", event => event.preventDefault());
-document.addEventListener("cut", event => event.preventDefault());
 document.addEventListener("dragstart", event => event.preventDefault());
 document.addEventListener("selectstart", event => {
     if (!event.target.closest("input, textarea, [contenteditable='true']")) event.preventDefault();
