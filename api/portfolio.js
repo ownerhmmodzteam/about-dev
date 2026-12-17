@@ -11,23 +11,23 @@ const portfolio = {
   projects: [
     {
       id: 'raivexa', slug: 'raivexa', name: 'RaiVexa', version: '34.0', status: 'Ditutup',
-      description: 'RaiVexa adalah aplikasi hiburan dan streaming Android yang menggabungkan penjelajahan Anime, Manhwa/Comic, Donghua, serta Drama Asia. Project ini mengembangkan katalog konten dan alur detail hingga pemutaran, dengan pengolahan data dari provider serta penyesuaian parser agar informasi judul, poster, chapter, dan stream dapat ditampilkan di aplikasi. RaiVexa kini resmi ditutup.',
-      category: 'Android / Streaming',
-      features: ['Aplikasi hiburan dan streaming Android', 'Katalog Anime dan Manhwa/Comic', 'Dukungan konten Donghua dan Drama Asia', 'Pengolahan data provider dan parser konten', 'Alur katalog, detail konten, dan pemutaran'],
+      description: 'RaiVexa adalah generasi ketiga sekaligus pengembangan lanjutan dari rangkaian sebelumnya, dengan cakupan Anime, Manhwa, Donghua, Drama, dan Drakor. Platform ini menyatukan lebih banyak kategori hiburan dalam satu pengalaman, didukung Homelab Server berkapasitas 12 Terabyte. RaiVexa menandai tahap paling luas dari evolusi project ini dan kini telah ditutup.',
+      category: 'Entertainment / Anime, Manhwa, Donghua, Drama & Drakor',
+      features: ["Generasi ketiga dari rangkaian project","Katalog Anime dan Manhwa","Dukungan Donghua, Drama, dan Drakor","Pengalaman hiburan dengan kategori yang lebih luas","Homelab Server dengan kapasitas 12 Terabyte","Project kini telah ditutup"],
       links: {}
     },
     {
       id: 'nest-stream', slug: 'nest-stream', name: 'Nest Stream', version: 'Arsip', status: 'Ditutup',
-      description: 'Nest Stream merupakan ekosistem hiburan digital yang menyatukan dua bagian utama: Animanga untuk Anime, Manga, Manhwa, Manhua, dan Comic; serta Nest Movie untuk film. Project ini dibangun sebagai satu tempat untuk menjelajahi konten animasi, komik, dan film, dengan perjalanan pengembangan yang dimulai dari gagasan awal pada 2018 dan terus berevolusi melalui beberapa tahap hingga era pengembangan baru. Kini project telah ditutup.',
-      category: 'Entertainment / Animanga & Movie',
-      features: ['Animanga: Anime, Manga, Manhwa, Manhua, dan Comic', 'Nest Movie: katalog film dan movie', 'Dua bagian utama dalam satu ekosistem hiburan', 'Project telah ditutup dan disimpan sebagai arsip'],
+      description: 'Nest Stream adalah generasi pertama dari rangkaian project hiburan digital ini, dengan fokus pada Anime dan Manhwa. Konten disusun dalam satu pengalaman penjelajahan dan membaca/menonton yang praktis, didukung Homelab Server dengan kapasitas penyimpanan 4 Terabyte. Nest Stream menjadi fondasi awal sebelum berevolusi ke generasi berikutnya.',
+      category: 'Entertainment / Anime & Manhwa',
+      features: ["Generasi pertama dari rangkaian project hiburan digital","Katalog Anime dan Manhwa","Penjelajahan konten dalam satu platform","Homelab Server dengan kapasitas 4 Terabyte","Fondasi awal untuk evolusi project berikutnya"],
       links: {}
     },
     {
       id: 'nexora', slug: 'nexora', name: 'Nexora', version: 'Arsip', status: 'Ditutup',
-      description: 'Nexora telah dinyatakan sebagai project yang ditutup. Detail fungsi dan fitur spesifiknya belum dapat dipastikan dari catatan pengembangan yang tersedia, sehingga informasinya tidak akan diisi dengan klaim yang belum terverifikasi.',
-      category: 'Archived Project',
-      features: ['Project telah ditutup', 'Disimpan sebagai bagian dari arsip portofolio'],
+      description: 'Nexora merupakan generasi kedua yang melanjutkan fondasi Nest Stream, dengan cakupan Anime, Manhwa, dan Donghua. Pengalaman hiburan dikembangkan lebih luas dalam satu platform, didukung Homelab Server berkapasitas 7 Terabyte. Nexora menjadi tahap evolusi berikutnya sebelum hadirnya RaiVexa.',
+      category: 'Entertainment / Anime, Manhwa & Donghua',
+      features: ["Generasi kedua, penerus Nest Stream","Katalog Anime dan Manhwa","Dukungan kategori Donghua","Pengalaman hiburan dalam satu platform","Homelab Server dengan kapasitas 7 Terabyte"],
       links: {}
     },
     {
