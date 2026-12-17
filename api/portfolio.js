@@ -10,11 +10,25 @@ const portfolio = {
   },
   projects: [
     {
-      id: 'nest-stream', slug: 'raivexa', name: 'RaiVexa', version: '34.0', status: 'Online',
+      id: 'raivexa', slug: 'raivexa', name: 'RaiVexa', version: '34.0', status: 'Ditutup',
       description: 'Platform hiburan digital untuk menjelajahi film, anime, dan konten Asia dalam satu tempat melalui pengalaman menjelajah yang modern dan nyaman.',
       category: 'Android / Streaming',
       features: ['Jelajahi film dan anime dari berbagai genre', 'Katalog konten Asia dalam satu aplikasi', 'Navigasi dan tampilan yang dirancang untuk perangkat mobile', 'Pengalaman menjelajah yang praktis'],
-      links: { download: 'https://www.mediafire.com/file/mvuu8eqpll2izdp/Nest+Stream_34.0.apk/file', review: 'https://vt.tiktok.com/ZS4Mvb25C/' }
+      links: {}
+    },
+    {
+      id: 'nest-stream', slug: 'nest-stream', name: 'Nest Stream', version: 'Arsip', status: 'Ditutup',
+      description: 'Nest Stream merupakan project aplikasi streaming yang kini telah dihentikan dan tidak lagi dikembangkan. Halaman ini disimpan sebagai arsip perjalanan project.',
+      category: 'Archived Project / Streaming',
+      features: ['Project aplikasi streaming', 'Dokumentasi perjalanan pengembangan', 'Status pengembangan telah dihentikan'],
+      links: {}
+    },
+    {
+      id: 'nexora', slug: 'nexora', name: 'Nexora', version: 'Arsip', status: 'Ditutup',
+      description: 'Nexora merupakan salah satu project yang telah dihentikan. Informasi ini dipertahankan sebagai arsip portofolio.',
+      category: 'Archived Project',
+      features: ['Project terdahulu', 'Dokumentasi perjalanan pengembangan', 'Status project telah ditutup'],
+      links: {}
     },
     {
       id: 'nest-music', slug: 'nest-music', name: 'Nest Music', version: 'Rebuild', status: 'Rebuild',
