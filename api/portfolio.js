@@ -11,23 +11,23 @@ const portfolio = {
   projects: [
     {
       id: 'raivexa', slug: 'raivexa', name: 'RaiVexa', version: '34.0', status: 'Ditutup',
-      description: 'Platform hiburan digital untuk menjelajahi film, anime, dan konten Asia dalam satu tempat melalui pengalaman menjelajah yang modern dan nyaman.',
+      description: 'RaiVexa adalah aplikasi hiburan dan streaming Android yang menggabungkan penjelajahan Anime, Manhwa/Comic, Donghua, serta Drama Asia. Project ini mengembangkan katalog konten dan alur detail hingga pemutaran, dengan pengolahan data dari provider serta penyesuaian parser agar informasi judul, poster, chapter, dan stream dapat ditampilkan di aplikasi. RaiVexa kini resmi ditutup.',
       category: 'Android / Streaming',
-      features: ['Jelajahi film dan anime dari berbagai genre', 'Katalog konten Asia dalam satu aplikasi', 'Navigasi dan tampilan yang dirancang untuk perangkat mobile', 'Pengalaman menjelajah yang praktis'],
+      features: ['Aplikasi hiburan dan streaming Android', 'Katalog Anime dan Manhwa/Comic', 'Dukungan konten Donghua dan Drama Asia', 'Pengolahan data provider dan parser konten', 'Alur katalog, detail konten, dan pemutaran'],
       links: {}
     },
     {
       id: 'nest-stream', slug: 'nest-stream', name: 'Nest Stream', version: 'Arsip', status: 'Ditutup',
-      description: 'Nest Stream merupakan project aplikasi streaming yang kini telah dihentikan dan tidak lagi dikembangkan. Halaman ini disimpan sebagai arsip perjalanan project.',
-      category: 'Archived Project / Streaming',
-      features: ['Project aplikasi streaming', 'Dokumentasi perjalanan pengembangan', 'Status pengembangan telah dihentikan'],
+      description: 'Nest Stream merupakan ekosistem hiburan digital yang menyatukan dua bagian utama: Animanga untuk Anime, Manga, Manhwa, Manhua, dan Comic; serta Nest Movie untuk film. Project ini dibangun sebagai satu tempat untuk menjelajahi konten animasi, komik, dan film, dengan perjalanan pengembangan yang dimulai dari gagasan awal pada 2018 dan terus berevolusi melalui beberapa tahap hingga era pengembangan baru. Kini project telah ditutup.',
+      category: 'Entertainment / Animanga & Movie',
+      features: ['Animanga: Anime, Manga, Manhwa, Manhua, dan Comic', 'Nest Movie: katalog film dan movie', 'Dua bagian utama dalam satu ekosistem hiburan', 'Project telah ditutup dan disimpan sebagai arsip'],
       links: {}
     },
     {
       id: 'nexora', slug: 'nexora', name: 'Nexora', version: 'Arsip', status: 'Ditutup',
-      description: 'Nexora merupakan salah satu project yang telah dihentikan. Informasi ini dipertahankan sebagai arsip portofolio.',
+      description: 'Nexora telah dinyatakan sebagai project yang ditutup. Detail fungsi dan fitur spesifiknya belum dapat dipastikan dari catatan pengembangan yang tersedia, sehingga informasinya tidak akan diisi dengan klaim yang belum terverifikasi.',
       category: 'Archived Project',
-      features: ['Project terdahulu', 'Dokumentasi perjalanan pengembangan', 'Status project telah ditutup'],
+      features: ['Project telah ditutup', 'Disimpan sebagai bagian dari arsip portofolio'],
       links: {}
     },
     {
