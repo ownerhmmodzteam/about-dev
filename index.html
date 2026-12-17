@@ -325,6 +325,32 @@
         </section>
     </main>
 
+    <div id="project-modal" class="project-modal" aria-hidden="true">
+        <div class="project-modal-backdrop" data-modal-close></div>
+        <section class="project-modal-panel glass" role="dialog" aria-modal="true" aria-labelledby="project-modal-title" tabindex="-1">
+            <button class="project-modal-close" type="button" aria-label="Tutup detail project" data-modal-close><i class="fas fa-xmark"></i></button>
+            <div class="project-modal-heading">
+                <span class="eyebrow"><span class="status-dot"></span> PROJECT DETAILS</span>
+                <span id="project-modal-status" class="project-modal-status">STATUS</span>
+            </div>
+            <h2 id="project-modal-title" class="project-modal-title">Project</h2>
+            <p id="project-modal-description" class="project-modal-description"></p>
+            <div class="project-modal-meta">
+                <div><span>Versi</span><strong id="project-modal-version">—</strong></div>
+                <div><span>Kategori</span><strong id="project-modal-category">—</strong></div>
+                <div><span>URL project</span><button id="project-copy-url" class="project-copy-url" type="button"><i class="fas fa-link"></i> Salin link</button></div>
+            </div>
+            <div class="project-modal-features">
+                <h3><i class="fas fa-sparkles"></i> Keunggulan & fitur</h3>
+                <ul id="project-modal-feature-list"></ul>
+            </div>
+            <div class="project-modal-actions">
+                <a id="project-modal-download" class="project-link primary" href="#" target="_blank" rel="noopener noreferrer"><i class="fas fa-download"></i> Download</a>
+                <a id="project-modal-review" class="project-link secondary" href="#" target="_blank" rel="noopener noreferrer"><i class="fab fa-tiktok"></i> Lihat review TikTok</a>
+            </div>
+            <p id="project-modal-note" class="project-modal-note" aria-live="polite"></p>
+        </section>
+    </div>
     <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
     <script src="/assets/js/app.js" defer></script>
