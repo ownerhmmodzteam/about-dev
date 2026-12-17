@@ -264,6 +264,23 @@ async function loadPortfolioData() {
     }
 }
 
-document.addEventListener("contextmenu", event => {
-    if (event.target.tagName === "IMG") event.preventDefault();
+// Discourage casual copying and long-press image/text actions on the portfolio.
+document.addEventListener("contextmenu", event => event.preventDefault());
+document.addEventListener("copy", event => event.preventDefault());
+document.addEventListener("cut", event => event.preventDefault());
+document.addEventListener("dragstart", event => event.preventDefault());
+document.addEventListener("selectstart", event => {
+    if (!event.target.closest("input, textarea, [contenteditable='true']")) event.preventDefault();
+});
+document.addEventListener("keydown", event => {
+    const key = event.key.toLowerCase();
+    const command = event.ctrlKey || event.metaKey;
+    const blockedShortcut = command && (
+        key === "u" || key === "s" ||
+        (event.shiftKey && ["i", "j", "c"].includes(key))
+    );
+    if (event.key === "F12" || blockedShortcut) {
+        event.preventDefault();
+        event.stopPropagation();
+    }
 });
