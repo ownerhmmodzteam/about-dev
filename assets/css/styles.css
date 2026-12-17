@@ -1002,3 +1002,28 @@
         font-size:12px !important;
     }
 }
+
+
+/* App-like interaction: suppress casual text selection and mobile long-press callouts. */
+html, body, body * {
+    -webkit-user-select: none !important;
+    user-select: none !important;
+    -webkit-touch-callout: none !important;
+    -webkit-tap-highlight-color: transparent;
+}
+input, textarea, [contenteditable="true"] {
+    -webkit-user-select: text !important;
+    user-select: text !important;
+    -webkit-touch-callout: default !important;
+}
+img, svg {
+    -webkit-user-drag: none;
+    user-drag: none;
+    pointer-events: none;
+}
+.manyaw-development-label {
+    cursor: default;
+    text-decoration: none;
+    pointer-events: none;
+    opacity: .82;
+}
