@@ -1037,3 +1037,29 @@ img, svg {
     pointer-events: none;
     opacity: .82;
 }
+
+/* Project artwork and responsive layout fixes */
+html{font-size:16px!important;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+nav.fixed{left:50%!important;right:auto!important;transform:translateX(-50%)!important;max-width:calc(100vw - 32px);width:max-content}
+@keyframes navIn{from{opacity:0;transform:translate(-50%,-20px)}to{opacity:1;transform:translate(-50%,0)}}
+.project-poster{overflow:hidden!important;flex:0 0 64px;display:block!important;background:rgba(255,255,255,.045)}
+.project-poster img,.project-icon img{display:block;width:100%;height:100%;object-fit:cover;border-radius:inherit;pointer-events:none}
+.project-card .flex.gap-3{display:flex;flex-wrap:wrap;min-width:0;align-items:stretch}
+.project-card .flex.gap-3>.project-link{flex:1 1 180px;min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere;text-align:center;line-height:1.4;padding:12px 14px}
+.project-card .flex.gap-3>.manyaw-development-label{flex-basis:100%}
+.project-card{min-width:0}
+.project-card p{overflow-wrap:anywhere}
+.project-card .tag{max-width:100%;white-space:normal;line-height:1.4}
+.project-modal-actions{grid-template-columns:repeat(2,minmax(0,1fr))}
+.project-modal-actions>.project-link{min-width:0;white-space:normal;overflow-wrap:anywhere}
+@media(min-width:641px){
+ nav.fixed{top:24px!important}
+ main{width:min(100%,1200px);padding-left:32px;padding-right:32px}
+ .project-card{min-width:0}
+}
+@media(max-width:640px){
+ nav.fixed{left:12px!important;right:12px!important;width:auto!important;max-width:none;transform:none!important}
+ .project-poster{flex-basis:58px}
+ .project-card .flex.gap-3>.project-link{flex:1 1 100%;width:100%}
+ .project-modal-actions{grid-template-columns:1fr}
+}
