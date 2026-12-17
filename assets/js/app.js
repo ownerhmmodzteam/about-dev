@@ -116,7 +116,7 @@ function setupProjectModal() {
 }
 
 function projectUrl(project) {
-    return window.location.origin + "/project/" + encodeURIComponent(project.slug);
+    return window.location.origin + "/?project=" + encodeURIComponent(project.slug);
 }
 
 function openProjectById(id) {
@@ -178,7 +178,7 @@ function openProject(project, updateUrl) {
 
     const note = document.getElementById("project-modal-note");
     note.textContent = project.links?.review ? "Bagikan halaman ini agar orang lain bisa melihat detail project." : "Link review TikTok untuk project ini belum ditambahkan.";
-    if (updateUrl) history.pushState({ project: project.slug }, "", "/project/" + encodeURIComponent(project.slug));
+    if (updateUrl) history.pushState({ project: project.slug }, "", "/?project=" + encodeURIComponent(project.slug));
     modal.classList.add("is-open");
     modal.setAttribute("aria-hidden", "false");
     document.body.classList.add("modal-open");
@@ -192,13 +192,18 @@ function closeProjectModal() {
     modal.setAttribute("aria-hidden", "true");
     document.body.classList.remove("modal-open");
     activeProject = null;
-    if (window.location.pathname.startsWith("/project/")) history.replaceState({}, "", "/#projects");
+    if (window.location.pathname.startsWith("/project/") || new URLSearchParams(window.location.search).has("project")) history.replaceState({}, "", "/#projects");
     openTab("projects");
 }
 
 function syncProjectRoute() {
-    const slug = decodeURIComponent(window.location.pathname.replace(/^\/project\//, "").replace(/\/$/, ""));
-    if (!window.location.pathname.startsWith("/project/")) {
+    const params = new URLSearchParams(window.location.search);
+    const querySlug = params.get("project");
+    const pathSlug = window.location.pathname.startsWith("/project/")
+        ? decodeURIComponent(window.location.pathname.replace(/^\/project\//, "").replace(/\/$/, ""))
+        : "";
+    const slug = querySlug || pathSlug;
+    if (!slug) {
         const modal = document.getElementById("project-modal");
         modal?.classList.remove("is-open");
         modal?.setAttribute("aria-hidden", "true");
@@ -206,7 +211,7 @@ function syncProjectRoute() {
         activeProject = null;
         return;
     }
-    const project = projectCatalog.find(item => item.slug === slug);
+    const project = projectCatalog.find(item => item.slug === slug || item.id === slug);
     if (project) openProject(project, false);
     else showToast("Project tidak ditemukan.");
 }
