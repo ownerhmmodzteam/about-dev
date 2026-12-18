@@ -249,7 +249,7 @@ async function buildFallbackPortfolio() {
             features: [...card.querySelectorAll(".tag")].map(tag => tag.textContent.trim()),
             links: {
                 download: links.find(link => /download/i.test(link.textContent))?.href || "",
-                review: links.find(link => /tiktok/i.test(link.href))?.href || ""
+                review: links.find(link => /tiktok/i.test(link.href))?.href || card.dataset.reviewUrl || ""
             }
         };
     });
