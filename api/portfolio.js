@@ -77,7 +77,7 @@ const portfolio = {
       description: 'Platform membaca dan menjelajahi manga, manhwa, serta komik dengan pengalaman yang rapi, nyaman, dan responsif.',
       category: 'Server / Reader',
       features: ['Menjelajahi manga dan manhwa', 'Pengalaman membaca yang nyaman', 'Eksplorasi komik dari berbagai sumber', 'Antarmuka responsif', 'Pengembangan sistem berbasis server'],
-      links: { community: 'https://whatsapp.com/channel/0029VbEHj7p4tRrppsYyxy3K' }
+      links: { community: 'https://whatsapp.com/channel/0029VbEHj7p4tRrppsYyxy3K', review: 'https://vt.tiktok.com/ZSGQEGLKx/' }
     }
   ],
   skills: [
