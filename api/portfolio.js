@@ -73,11 +73,11 @@ const portfolio = {
       links: { download: 'https://www.mediafire.com/file/phxsiyhb6yqukd0/app-release.apk/file', review: 'https://vt.tiktok.com/ZSpXWNcYH/' }
     },
 {
-      id: 'manyaw', slug: 'manyaw', name: 'ManYaw', version: 'Dalam pengembangan', status: 'In Development',
-      description: 'Platform membaca dan menjelajahi manga, manhwa, serta komik dengan pengalaman yang rapi, nyaman, dan responsif.',
-      category: 'Server / Reader',
-      features: ['Menjelajahi manga dan manhwa', 'Pengalaman membaca yang nyaman', 'Eksplorasi komik dari berbagai sumber', 'Antarmuka responsif', 'Pengembangan sistem berbasis server'],
-      links: { community: 'https://whatsapp.com/channel/0029VbEHj7p4tRrppsYyxy3K', review: 'https://vt.tiktok.com/ZSGQEGLKx/' }
+      id: 'manyaw', slug: 'manyaw', name: 'ManYaw', version: 'Public Release', status: 'Public Release',
+      description: 'ManYaw adalah aplikasi Apps Reader untuk menjelajahi dan membaca manga, manhwa, serta komik dengan pengalaman yang nyaman dan responsif. Rilis publik ini menghadirkan dukungan Login Google serta pembaruan UI dan UX.',
+      category: 'Apps Reader',
+      features: ['Login Google', 'New UI & UX', 'Menjelajahi manga, manhwa, dan komik', 'Pengalaman membaca yang nyaman', 'Antarmuka responsif'],
+      links: { download: 'https://www.mediafire.com/file/qto8bllri2lckft/ManYaw.apk/file', community: 'https://whatsapp.com/channel/0029VbEHj7p4tRrppsYyxy3K', review: 'https://vt.tiktok.com/ZSGQEGLKx/' }
     }
   ],
   skills: [
