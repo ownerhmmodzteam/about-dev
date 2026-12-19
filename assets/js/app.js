@@ -80,6 +80,7 @@ function setupInteractions() {
         card.setAttribute("tabindex", "0");
         card.setAttribute("aria-label", "Buka detail " + (card.querySelector("h3")?.textContent || "project"));
         const open = event => {
+            if (event.type === "click" && event.target.closest("a, button, input, select, textarea")) return;
             if (event.type === "keydown" && !["Enter", " "].includes(event.key)) return;
             event.preventDefault();
             openProjectById(card.dataset.projectId);
